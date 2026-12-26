@@ -477,7 +477,7 @@ a.link, .link { color: var(--accent-ink); font-weight: 600; text-decoration: und
 .matrix td.P3 { background: var(--p3); color: var(--on-p3); } .matrix td.P4 { background: var(--p4); color: var(--on-p4); }
 .ladder { display: flex; flex-direction: column; gap: 10px; }
 .ladder .lv { display: flex; gap: 12px; align-items: center; background: var(--surface-2); border: var(--border-w) solid var(--border); border-radius: 12px; padding: 12px 14px; font-size: 0.85rem; }
-.ladder .lv b:first-child { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; flex: none; color: #fff; }
+.ladder .lv > b:first-child { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; flex: none; color: #fff; }
 .empty { text-align: center; padding: 48px 20px; color: var(--text-muted); }
 .kv { display: flex; justify-content: space-between; gap: 10px; font-size: 0.85rem; padding: 7px 0; border-bottom: var(--border-w) solid var(--border); }
 .kv:last-child { border-bottom: 0; }
